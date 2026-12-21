@@ -25,6 +25,7 @@ All projects are included in [`C#.slnx`](C%23.slnx).
 | [`LaptopShop`](LaptopShop) | `Shop` class with overloaded indexers (`int`, `string`, `double`) and price validation |
 | [`PointOperators`](PointOperators) | 2D `Point` class with overloaded `-` (distance), `==`, `!=`, `++`, and `--` operators |
 | [`DocumentWorkerApp`](DocumentWorkerApp) | Inheritance and method overriding (`DocumentWorker`, `ProDocumentWorker`, `ExpertDocumentWorker`) |
+| [`SolarSystemList`](SolarSystemList) | `CelestialBody` hierarchy (`Planet`, `Satellite`) with volume/surface area calculations, heaviest-planet lookup, and search |
 
 ### Interfaces & Design Patterns
 | Project | Description |
@@ -43,8 +44,7 @@ All projects are included in [`C#.slnx`](C%23.slnx).
 ### Starter Templates
 | Project | Description |
 | --- | --- |
-| [`SolarSystemList`](SolarSystemList) | Starter .NET 10 console template |
-| [`Testt`](Testt) | Starter .NET 10 console template |
+| [`Testt`](Testt) | Scratch .NET 10 console project |
 
 ## Requirements
 
