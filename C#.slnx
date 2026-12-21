@@ -1,0 +1,22 @@
+<Solution>
+  <Project Path="019Delegates/019Delegates.csproj" Id="cf99540a-6923-47d5-913b-b06c73f39a7d" />
+  <Project Path="020_Lamdba/020_Lamdba.csproj" Id="24c60ba0-f8a0-43e9-bf46-d930cdd8b45b" />
+  <Project Path="021_Events/021_Events.csproj" Id="bf90c101-c9d1-4a66-9115-02476bdfc4b5" />
+  <Project Path="CarManagement_Classes/CarManagement_Classes.csproj" Id="ad2f82ab-0385-4340-b5e3-909d169d461a" />
+  <Project Path="ColoredPrint/ColoredPrint.csproj" Id="1e1a175f-3be9-4632-9713-2f7eaa44f9dc" />
+  <Project Path="DocumentWorkerApp/DocumentWorkerApp.csproj" Id="405dae4d-d2c6-49fd-b8b0-29b2f046822c" />
+  <Project Path="GeometryFigures/GeometryFigures.csproj" Id="e0ae5519-fb9c-411e-b981-5c97da45c611" />
+  <Project Path="HomeLibrary/HomeLibrary.csproj" Id="a0f1c30b-ba1f-4ea3-bfc7-719680da44f8" />
+  <Project Path="LaptopShop/LaptopShop.csproj" Id="3efcf5ba-10d3-4dce-be27-cfcdf68aafcf" />
+  <Project Path="MatrixRowMin/MatrixRowMin.csproj" Id="ada98d19-dbf0-4834-b3e4-1924e068fa0f" />
+  <Project Path="MediaPlayer/MediaPlayer.csproj" Id="7482b123-511a-4eb8-9596-4dcb25a8752f" />
+  <Project Path="NumberRepeater/NumberRepeater.csproj" />
+  <Project Path="PointOperators/PointOperators.csproj" Id="7b5c9d1e-c779-4195-9e18-8c37cad2855b" />
+  <Project Path="SevenWonders/SevenWonders.csproj" Id="f81b4fe7-7c4d-4ce3-ab84-0fbe722e6554" />
+  <Project Path="ShapeBridge/ShapeBridge.csproj" Id="ea97487e-1252-4ba3-a6ac-ecab35cd34db" />
+  <Project Path="SolarSystemList/SolarSystemList.csproj" Id="9ffd824a-102e-471e-829a-4ba2a3dd6e18" />
+  <Project Path="StringOperations/StringOperations.csproj" Id="ac66458c-bcb7-4015-becc-7ca1a8632d5c" />
+  <Project Path="StringStatistics/StringStatistics.csproj" Id="02218d3c-71a3-4381-8d20-6e7b7dc35d4a" />
+  <Project Path="Testt/Testt.csproj" Id="3224631c-9586-4514-bac2-e89e0d353c94" />
+  <Project Path="TrainStruct/TrainStruct.csproj" Id="83bd89fd-d28e-4b67-a03e-125aa29e4ce9" />
+</Solution>
