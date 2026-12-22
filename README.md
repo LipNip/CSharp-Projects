@@ -33,6 +33,7 @@ All projects are included in [`C#.slnx`](C%23.slnx).
 | [`GeometryFigures`](GeometryFigures) | Abstract `Figure` base class and `IMove` interface implemented by `Line`, `Triangle`, `Rectangle`, and `Circle` |
 | [`MediaPlayer`](MediaPlayer) | Explicit interface implementation resolving member conflicts between `IPlayable` and `IRecodable` |
 | [`ShapeBridge`](ShapeBridge) | Bridge design pattern separating shapes (`Square`, `Triangle`, `Pentagon`) from line styles (`DotLine`, `DashDotLine`) |
+| [`CustomList`](CustomList) | Custom generic `MyList<T>` implementing `IEnumerable` with dynamic resizing, indexer, `Add`/`RemoveAt`, and `MyListEnumerator<T>` |
 
 ### Delegates, Lambdas & Events
 | Project | Description |

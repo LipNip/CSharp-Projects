@@ -4,6 +4,7 @@
   <Project Path="021_Events/021_Events.csproj" Id="bf90c101-c9d1-4a66-9115-02476bdfc4b5" />
   <Project Path="CarManagement_Classes/CarManagement_Classes.csproj" Id="ad2f82ab-0385-4340-b5e3-909d169d461a" />
   <Project Path="ColoredPrint/ColoredPrint.csproj" Id="1e1a175f-3be9-4632-9713-2f7eaa44f9dc" />
+  <Project Path="CustomList/CustomList.csproj" Id="a0bcc4dd-1a69-4e91-9e1a-390f6deccc3b" />
   <Project Path="DocumentWorkerApp/DocumentWorkerApp.csproj" Id="405dae4d-d2c6-49fd-b8b0-29b2f046822c" />
   <Project Path="GeometryFigures/GeometryFigures.csproj" Id="e0ae5519-fb9c-411e-b981-5c97da45c611" />
   <Project Path="HomeLibrary/HomeLibrary.csproj" Id="a0f1c30b-ba1f-4ea3-bfc7-719680da44f8" />
