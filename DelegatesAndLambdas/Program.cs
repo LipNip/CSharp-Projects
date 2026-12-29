@@ -6,6 +6,12 @@
         {
             Console.WriteLine(operation(a, b));
         }
+
+        static void CalculateSquare(double x, Square square)
+        {
+            Console.WriteLine($"Square of {x}: {square(x)}");
+        }
+
         static void Main(string[] args)
         {
             //Завдання 1. Створіть анонімний метод, який приймає як параметри три цілих аргументи і повертає середнє арифметичне цих аргументів.
@@ -14,7 +20,7 @@
                 return (a + b + c) / 3.0;
             };
 
-            Console.WriteLine(average(7, 5, 3));
+            Console.WriteLine($"Average (8, 5, 3): {average(8, 5, 3)}");
 
             //Завдання 2. Створіть чотири лямбда оператора для виконання арифметичних дій: (Add – додавання, Sub – віднімання, Mul – множення, Div – діл). Кожен лямбда оператор повинен приймати два аргументи та повертати результат обчислення. Написати програму, яка виконуватиме арифметичні дії, вказані користувачем.
             Operation add = (a, b) => { return a + b; };
@@ -42,7 +48,7 @@
                 }
 
             } while (operation != "+" && operation != "-" && operation != "*" && operation != "/");
-            
+
             Console.Write($"{a} {operation} {b} = ");
             switch (operation)
             {
@@ -67,12 +73,9 @@
                     break;
             }
 
-
             //Завдання 3. Створіть лямбда-вираз для виконання обчислення квадрата числа.
-            SquareDelegate squareDelegate = x => x * x;
-
             Console.WriteLine();
-            Console.WriteLine(squareDelegate(4));
+            CalculateSquare(4, x => x * x);
         }
     }
 }

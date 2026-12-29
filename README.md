@@ -41,6 +41,7 @@ All projects are included in [`C#.slnx`](C%23.slnx).
 | [`019Delegates`](019Delegates) | Custom delegates and generic `MyAction<T>` used to iterate over a `Student` array |
 | [`020_Lamdba`](020_Lamdba) | Delegates, lambda notes, and generic `MyPredicate<T>` filtering integers |
 | [`021_Events`](021_Events) | Event-driven examples: `Counter`, `Person`/`Shop` (`BuyEventArgs`), and `Ping`/`Pong` (`PingPongEventArgs`) |
+| [`DelegatesAndLambdas`](DelegatesAndLambdas) | Anonymous method (average of 3 ints), lambda arithmetic operators (`+`, `-`, `*`, `/`), and lambda expression (square) |
 
 ### Starter Templates
 | Project | Description |
