@@ -14,8 +14,10 @@
   <Project Path="MediaPlayer/MediaPlayer.csproj" Id="7482b123-511a-4eb8-9596-4dcb25a8752f" />
   <Project Path="NumberRepeater/NumberRepeater.csproj" />
   <Project Path="PointOperators/PointOperators.csproj" Id="7b5c9d1e-c779-4195-9e18-8c37cad2855b" />
+  <Project Path="SessionEvents/SessionEvents.csproj" Id="17ce7eb9-1a91-4a31-9aca-3d3b53a36467" />
   <Project Path="SevenWonders/SevenWonders.csproj" Id="f81b4fe7-7c4d-4ce3-ab84-0fbe722e6554" />
   <Project Path="ShapeBridge/ShapeBridge.csproj" Id="ea97487e-1252-4ba3-a6ac-ecab35cd34db" />
+  <Project Path="ShopEvents/ShopEvents.csproj" Id="93f1a13d-77d4-48d4-853d-8cbee8a127ac" />
   <Project Path="SolarSystemList/SolarSystemList.csproj" Id="9ffd824a-102e-471e-829a-4ba2a3dd6e18" />
   <Project Path="StringOperations/StringOperations.csproj" Id="ac66458c-bcb7-4015-becc-7ca1a8632d5c" />
   <Project Path="StringStatistics/StringStatistics.csproj" Id="02218d3c-71a3-4381-8d20-6e7b7dc35d4a" />
