@@ -42,6 +42,11 @@ All projects are included in [`C#.slnx`](C%23.slnx).
 | [`020_Lamdba`](020_Lamdba) | Delegates, lambda notes, and generic `MyPredicate<T>` filtering integers |
 | [`021_Events`](021_Events) | Event-driven examples: `Counter`, `Person`/`Shop` (`BuyEventArgs`), and `Ping`/`Pong` (`PingPongEventArgs`) |
 | [`DelegatesAndLambdas`](DelegatesAndLambdas) | Anonymous method (average of 3 ints), lambda arithmetic operators (`+`, `-`, `*`, `/`), and lambda expression (square) |
+| [`SessionEvents`](SessionEvents) | Event notification when a `Student` completes a session (`SessionCompletedEventArgs`) handled by `Parent` |
+| [`ShopEvents`](ShopEvents) | Age-check event example using a custom delegate between `Person` and `Shop` |
+| [`LoginEvents`](LoginEvents) | Event-based user login authentication (`LoginEventArgs`) between `User` and `Register` |
+| [`PingPong`](PingPong) | Alternating `Ping`/`Pong` event exchange using `EventHandler<PingPongEventArgs>` |
+| [`PropertyChangedEvents`](PropertyChangedEvents) | Custom `IPropertyChanged` interface and `PropertyEventArgs` tracking `Product` property changes |
 
 ### Starter Templates
 | Project | Description |

@@ -10,10 +10,13 @@
   <Project Path="GeometryFigures/GeometryFigures.csproj" Id="e0ae5519-fb9c-411e-b981-5c97da45c611" />
   <Project Path="HomeLibrary/HomeLibrary.csproj" Id="a0f1c30b-ba1f-4ea3-bfc7-719680da44f8" />
   <Project Path="LaptopShop/LaptopShop.csproj" Id="3efcf5ba-10d3-4dce-be27-cfcdf68aafcf" />
+  <Project Path="LoginEvents/LoginEvents.csproj" Id="19b4e12a-7346-451a-beba-c11208ef534e" />
   <Project Path="MatrixRowMin/MatrixRowMin.csproj" Id="ada98d19-dbf0-4834-b3e4-1924e068fa0f" />
   <Project Path="MediaPlayer/MediaPlayer.csproj" Id="7482b123-511a-4eb8-9596-4dcb25a8752f" />
   <Project Path="NumberRepeater/NumberRepeater.csproj" />
+  <Project Path="PingPong/PingPong.csproj" Id="662f5085-3a37-4dde-9924-8545dfd111fe" />
   <Project Path="PointOperators/PointOperators.csproj" Id="7b5c9d1e-c779-4195-9e18-8c37cad2855b" />
+  <Project Path="PropertyChangedEvents/PropertyChangedEvents.csproj" Id="835b38db-9a14-48dc-9db4-44b22bef100a" />
   <Project Path="SessionEvents/SessionEvents.csproj" Id="17ce7eb9-1a91-4a31-9aca-3d3b53a36467" />
   <Project Path="SevenWonders/SevenWonders.csproj" Id="f81b4fe7-7c4d-4ce3-ab84-0fbe722e6554" />
   <Project Path="ShapeBridge/ShapeBridge.csproj" Id="ea97487e-1252-4ba3-a6ac-ecab35cd34db" />
